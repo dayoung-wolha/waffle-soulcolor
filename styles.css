@@ -91,8 +91,6 @@ body {
 .lead em {
   font-style: normal;
   color: #F2D38F;
-  background-image: linear-gradient(180deg, rgba(217, 182, 92, 0) 86%, rgba(217, 182, 92, .55) 86%);
-  padding: 0 2px;
 }
 .sub {
   margin: 0 0 18px;
